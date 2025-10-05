@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+    scanf("%d %d", &a, &b);
+    int small = (a>b) ? b : a;
+    int gcd = 0;
+    for(int i=1; i<=small; i++)
+    {
+        if(a%i == 0 && b%i == 0)
+        {
+            gcd = i;
+        }
+    }
+    printf("%d", gcd);
+    return 0;
+}
